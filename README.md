@@ -1,3 +1,7 @@
+> **Backup/clone of [MarshMeadow/flappy-rat-mod](https://github.com/MarshMeadow/flappy-rat-mod)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # Flappy Rat APK Mod
 
 [**More Info In Releases**](https://github.com/MarshMeadow/flappy-rat-mod/releases) (Read bottom of page).. 
