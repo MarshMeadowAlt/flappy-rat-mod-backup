@@ -1,3 +1,7 @@
+> **Backup/clone of [MarshMeadow/flappy-rat-mod](https://github.com/MarshMeadow/flappy-rat-mod) — fork of [00-Evan/shattered-pixel-dungeon](https://github.com/00-Evan/shattered-pixel-dungeon)** — mirrored copy for archival; development happens on the upstream repo.
+
+---
+
 > **Backup/clone of [MarshMeadow/flappy-rat-mod](https://github.com/MarshMeadow/flappy-rat-mod)** — mirrored copy for archival; development happens on the original repo.
 
 ---
